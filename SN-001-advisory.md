@@ -1,4 +1,5 @@
-# Advisory — SN-001
+# Advisory — SN-001 
+# Co-authors: RafuCyberSec (Muhammad Rafay Ali) and NoirOmen (Muhammad Ayaan Azeem)
 
 **Title:** SupaNext CMS (drylikov/CMS): unauthenticated full database read/write via public Supabase anon key — no Row Level Security shipped or enforced
 
